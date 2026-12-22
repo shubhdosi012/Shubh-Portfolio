@@ -2188,3 +2188,37 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .project-card, .project-img, .progress-card, .skill-tag { transition: none !important; }
 }
+
+/* PREMIUM LIGHT THEME — editorial, airy and accessible */
+:root{color-scheme:light;--accent-primary:#2563eb;--accent-secondary:#7c3aed;--accent-tertiary:#0d9488;--bg-primary:#f7f9fc;--bg-secondary:#fff;--text-primary:#111827;--text-secondary:#596579}
+html,body{background:#f7f9fc;color:#111827}
+body{background:radial-gradient(ellipse at 8% 0%,rgba(37,99,235,.07),transparent 32rem),radial-gradient(ellipse at 94% 22%,rgba(124,58,237,.055),transparent 28rem),#f7f9fc}
+.navbar{background:rgba(255,255,255,.86);border-bottom:1px solid #e5eaf2;box-shadow:0 5px 24px rgba(15,23,42,.04);backdrop-filter:blur(20px)}
+.navbar.scrolled{background:rgba(255,255,255,.96);box-shadow:0 10px 35px rgba(15,23,42,.08)}
+.nav-link{color:#475569}.nav-link:hover,.nav-link.active{color:#2563eb}
+.nav-brand,.hero-name{background:linear-gradient(100deg,#1d4ed8,#7c3aed);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.nav-cta{background:#172554;color:#fff;border-radius:999px}
+.hero{color:#111827;background:radial-gradient(ellipse at 75% 28%,rgba(99,102,241,.11),transparent 32rem),radial-gradient(ellipse at 18% 70%,rgba(14,165,233,.08),transparent 28rem),linear-gradient(180deg,#fff,#f7f9ff)}
+.hero-title,.hero-greeting,.hero-typed,.hero-description,.section-title,.about-text p,.contact-title{color:#172033}
+.typed-text{color:#4f46e5}
+.hero-badge{background:rgba(255,255,255,.9);border:1px solid #dbe4f2;color:#334155;box-shadow:0 8px 26px rgba(15,23,42,.05)}
+.hero-stats{color:#172033}.stat-label,.project-info p,.progress-label{color:#64748b}
+.section-tag{color:#2563eb}.section-line{background:linear-gradient(90deg,#2563eb,#8b5cf6,transparent)}
+.btn-primary{background:linear-gradient(110deg,#2563eb,#6d5dfc);color:#fff;border:0;box-shadow:0 9px 24px rgba(37,99,235,.2)}
+.btn-outline{color:#1e40af;border:1px solid #c7d5ec;background:rgba(255,255,255,.8)}
+.skill-tag,.achievement-item,.progress-card{color:#334155;background:rgba(255,255,255,.92);border:1px solid #e2e8f0;box-shadow:0 10px 32px rgba(15,23,42,.045)}
+.project-card{background:#fff;border:1px solid #e5eaf2;border-radius:22px;box-shadow:0 12px 34px rgba(15,23,42,.055);overflow:hidden}
+.project-card:hover{border-color:#b7c9f4;box-shadow:0 22px 50px rgba(30,64,175,.11);transform:translateY(-6px)}
+.project-image{background:#f1f5f9;overflow:hidden}.project-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .6s ease}
+.project-card:hover .project-img{transform:scale(1.045)}
+.project-tags .tag{color:#334155;background:#f1f5f9;border:1px solid #e2e8f0}
+.project-info h3,.progress-card h3,.about-skills h3{color:#172033}
+.project-github-btn{color:#1d4ed8}
+.filter-btn{color:#475569;background:#fff;border:1px solid #e2e8f0}
+.filter-btn.active{color:#fff;background:#1d4ed8;border-color:#1d4ed8}
+.contact-wrapper{background:linear-gradient(135deg,#fff,#f0f5ff);border:1px solid #dce5f2;box-shadow:0 18px 50px rgba(15,23,42,.06);border-radius:26px}
+.contact-description{color:#64748b}.contact-link-item{color:#1e293b;border-bottom-color:#e2e8f0}
+.footer{color:#64748b;border-top:1px solid #e2e8f0;background:#fff}.footer-brand{color:#172033}
+.mobile-menu{background:rgba(255,255,255,.98)}.mobile-link{color:#172033}
+.cursor-dot{background:#2563eb}.cursor-ring{border-color:rgba(37,99,235,.45)}
+@media(prefers-reduced-motion:reduce){.project-card,.project-img,.progress-card,.skill-tag{transition:none!important}}
