@@ -94,6 +94,42 @@ document.addEventListener("DOMContentLoaded",function(){
     document.getElementById("formNote").textContent="Your email app should open with the message prepared. Review it and press Send in your email app.";
     window.location.href=url;
   });
+
+  const commitFeed=document.getElementById("githubCommitFeed");
+  if(commitFeed){
+    fetch("https://api.github.com/users/shubhdosi012/events/public?per_page=30",{headers:{Accept:"application/vnd.github+json"}})
+      .then(function(response){if(!response.ok)throw new Error("GitHub API unavailable");return response.json();})
+      .then(function(events){
+        const commits=[];
+        events.filter(function(event){return event.type==="PushEvent";}).forEach(function(event){
+          (event.payload&&event.payload.commits||[]).forEach(function(commit){
+            if(commit.sha&&!commits.some(function(item){return item.sha===commit.sha;})){
+              commits.push({sha:commit.sha,message:commit.message||"Commit",repo:event.repo.name,date:event.created_at});
+            }
+          });
+        });
+        commitFeed.replaceChildren();
+        if(!commits.length){
+          const empty=document.createElement("p");empty.className="commit-empty";empty.textContent="No recent public push events found. Visit GitHub for the full commit history.";commitFeed.appendChild(empty);return;
+        }
+        commits.slice(0,3).forEach(function(commit){
+          const item=document.createElement("a");item.className="commit-item";
+          item.href="https://github.com/"+commit.repo+"/commit/"+commit.sha;
+          item.target="_blank";item.rel="noopener noreferrer";
+          const message=document.createElement("strong");message.textContent=commit.message.split("\\n")[0];
+          const meta=document.createElement("small");meta.textContent=commit.repo+" · "+new Date(commit.date).toLocaleDateString(undefined,{month:"short",day:"numeric"});
+          const arrow=document.createElement("span");arrow.className="commit-arrow";arrow.textContent="↗";
+          item.append(message,meta,arrow);commitFeed.appendChild(item);
+        });
+      })
+      .catch(function(){
+        commitFeed.replaceChildren();
+        const fallback=document.createElement("p");fallback.className="commit-empty";fallback.textContent="Live commit feed is temporarily unavailable.";
+        const link=document.createElement("a");link.href="https://github.com/shubhdosi012?tab=repositories";link.target="_blank";link.rel="noopener noreferrer";link.textContent="Browse public repositories ↗";
+        commitFeed.append(fallback,link);
+      });
+  }
+
   document.getElementById("year").textContent=new Date().getFullYear();
 
   const revealTargets=document.querySelectorAll(".section-heading,.about-story,.education-card,.expertise-card,.project-card,.timeline-item,.activity-card,.contact-panel,.insight-card");
