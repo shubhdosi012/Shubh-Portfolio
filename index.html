@@ -1,470 +1,213 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shubh Dosi | Developer Portfolio</title>
-    <meta name="description" content="B.Tech CSE (AI & ML) student at JECRC University. Aspiring Tech Leader, Software Engineer & AI/ML Enthusiast — building, exploring, and pushing boundaries.">
-    <meta name="keywords" content="Shubh Dosi, Portfolio, B.Tech CSE, AI, ML, JECRC University, Software Engineer, Developer, SIH">
-    <meta name="author" content="Shubh Dosi">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Shubh Dosi | Developer Portfolio">
-    <meta property="og:description" content="B.Tech CSE (AI & ML) student at JECRC University. Aspiring Tech Leader & AI/ML Enthusiast.">
-    <meta property="og:type" content="website">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Shubh Dosi — AI Engineer & Software Developer</title>
+  <meta name="description" content="Shubh Dosi is a B.Tech CSE (AI & ML) student at JECRC University, building intelligent experiences with AI and code. Explore projects, skills and learning journey.">
+  <meta name="keywords" content="Shubh Dosi, AI Engineer, Software Developer, AI ML, JECRC University, React, Python, Portfolio">
+  <meta name="author" content="Shubh Dosi">
+  <link rel="canonical" href="https://shubh-portfolio-three-taupe.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shubh Dosi — AI Engineer & Software Developer">
+  <meta property="og:description" content="Building intelligent experiences with AI & Code.">
+  <meta property="og:url" content="https://shubh-portfolio-three-taupe.vercel.app/">
+  <meta property="og:image" content="https://raw.githubusercontent.com/shubhdosi012/Shubh-Portfolio/main/profile.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230071e3'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-size='28' font-weight='700' fill='white'%3ESD%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Shubh Dosi","url":"https://shubh-portfolio-three-taupe.vercel.app/","sameAs":["https://github.com/shubhdosi012","https://www.linkedin.com/in/shubh-dosi-575323311/","https://leetcode.com/u/shubhdosi012/"],"alumniOf":{"@type":"CollegeOrUniversity","name":"JECRC University"},"description":"AI & ML student and software developer."}
+  </script>
 </head>
 <body>
-
-    <!-- Custom Cursor -->
-    <div class="cursor-dot" id="cursorDot"></div>
-    <div class="cursor-ring" id="cursorRing"></div>
-
-    <!-- Navbar -->
-    <nav class="navbar" id="navbar">
-        <a href="#home" class="nav-brand">Shubh Dosi</a>
-
-        <div class="nav-links" id="navLinks">
-            <a href="#home" class="nav-link active">Home</a>
-            <a href="#about" class="nav-link">About</a>
-            <a href="#projects" class="nav-link">Projects</a>
-            <a href="#progress" class="nav-link">Progress</a>
-            <a href="#contact" class="nav-link">Contact</a>
-        </div>
-
-        <div class="nav-actions">
-            <div class="nav-socials">
-                <a href="https://github.com/shubhdosi012" target="_blank" rel="noopener" aria-label="GitHub">
-                    <i data-lucide="github"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/shubh-dosi-575323311/" target="_blank" rel="noopener" aria-label="LinkedIn">
-                    <i data-lucide="linkedin"></i>
-                </a>
-                <a href="https://leetcode.com/u/shubhdosi012/" target="_blank" rel="noopener" aria-label="LeetCode">
-                    <i data-lucide="code-2"></i>
-                </a>
-            </div>
-            <a href="#contact" class="nav-cta">Contact Me</a>
-            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Shubh Dosi home">SHUBH DOSI<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation"><i data-lucide="menu"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#expertise" class="nav-link">Expertise</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark theme" title="Switch theme"><i data-lucide="moon"></i></button>
+        <a class="button button-small button-dark" href="https://github.com/shubhdosi012/shubh-class-project/raw/refs/heads/main/public/shubh-dosi-resume.pdf" target="_blank" rel="noopener noreferrer"><i data-lucide="file-down"></i> Resume</a>
+      </div>
     </nav>
+  </header>
 
-    <!-- Mobile Menu Overlay -->
-    <div class="mobile-menu" id="mobileMenu">
-        <div class="mobile-menu-content">
-            <a href="#home" class="mobile-link">Home</a>
-            <a href="#about" class="mobile-link">About</a>
-            <a href="#projects" class="mobile-link">Projects</a>
-            <a href="#progress" class="mobile-link">Progress</a>
-            <a href="#contact" class="mobile-link">Contact</a>
-            <div class="mobile-socials">
-                <a href="https://github.com/shubhdosi012" target="_blank" rel="noopener"><i data-lucide="github"></i></a>
-                <a href="https://www.linkedin.com/in/shubh-dosi-575323311/" target="_blank" rel="noopener"><i data-lucide="linkedin"></i></a>
-                <a href="https://leetcode.com/u/shubhdosi012/" target="_blank" rel="noopener"><i data-lucide="code-2"></i></a>
-                <a href="mailto:shubhdosi012@gmail.com"><i data-lucide="mail"></i></a>
-            </div>
+  <main id="main">
+    <section class="hero section-anchor" id="home">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> HELLO, I'M SHUBH DOSI</p>
+          <p class="hero-kicker">AI ENGINEERING <span>·</span> SOFTWARE DEVELOPMENT</p>
+          <h1>Building intelligent<br><span>experiences</span> with AI &amp; Code.</h1>
+          <p class="hero-description">I'm an AI &amp; ML student and software developer passionate about building intelligent applications, solving problems and turning ideas into meaningful digital products.</p>
+          <div class="role-line">Currently exploring <span id="roleText">AI engineering</span><span class="typing-caret">|</span></div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <i data-lucide="arrow-up-right"></i></a>
+            <a class="button button-quiet" href="mailto:shubhdosi012@gmail.com?subject=Resume%20request">Request my resume <i data-lucide="arrow-up-right"></i></a>
+          </div>
+          <div class="social-row" aria-label="Social links">
+            <a href="https://github.com/shubhdosi012" target="_blank" rel="noopener noreferrer"><i data-lucide="github"></i><span>GitHub</span></a>
+            <a href="https://www.linkedin.com/in/shubh-dosi-575323311/" target="_blank" rel="noopener noreferrer"><i data-lucide="linkedin"></i><span>LinkedIn</span></a>
+            <a href="https://leetcode.com/u/shubhdosi012/" target="_blank" rel="noopener noreferrer"><i data-lucide="code-2"></i><span>LeetCode</span></a>
+            <a href="mailto:shubhdosi012@gmail.com"><i data-lucide="mail"></i><span>Email</span></a>
+          </div>
         </div>
-    </div>
-
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <canvas id="particleCanvas"></canvas>
-        <div class="hero-content">
-            <div class="hero-badge">
-                <span class="badge-dot"></span>
-                <span>B.Tech CSE (AI &amp; ML) · JECRC University</span>
-            </div>
-
-            <!-- Profile Picture -->
-            <div class="hero-avatar">
-                <img src="profile.jpg" alt="Shubh Dosi" width="150" height="150">
-                <div class="avatar-ring"></div>
-            </div>
-
-            <h1 class="hero-title">
-                <span class="hero-greeting">Hello World! I'm</span>
-                <span class="hero-name">Shubh Dosi</span>
-            </h1>
-            <h2 class="hero-typed">
-                I'm passionate about <span class="typed-text" id="typedText"></span><span class="typed-cursor">|</span>
-            </h2>
-            <p class="hero-description">
-                B.Tech CSE (AI & ML) @ JECRC University · AI builder · SIH participant · Turning ideas into useful digital products
-            </p>
-            <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary">
-                    <i data-lucide="folder-open"></i>
-                    View Projects
-                </a>
-                <a href="#contact" class="btn btn-outline">
-                    <i data-lucide="send"></i>
-                    Get in Touch
-                </a>
-            </div>
-            <div class="hero-stats">
-                <div class="stat-item">
-                    <span class="stat-number" data-count="38">0</span>
-                    <span class="stat-label">Python Learning Files</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat-item">
-                    <span class="stat-number" data-count="12">0</span>
-                    <span class="stat-label">C Programs</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat-item">
-                    <span class="stat-number" data-count="4">0</span>
-                    <span class="stat-label">Public Repositories</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat-item">
-                    <span class="stat-number" data-count="2">0</span>
-                    <span class="stat-label">Python Mini Projects</span>
-                </div>
-            </div>
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <div class="portrait-topline"><span>PERSONAL PROFILE</span><span>01 / 06</span></div>
+            <img src="profile.jpg" alt="Portrait of Shubh Dosi" width="560" height="620" fetchpriority="high">
+            <div class="portrait-caption"><span class="portrait-caption-mark">SD</span><span><strong>Shubh Dosi</strong><small>B.Tech CSE · AI &amp; ML</small></span><i data-lucide="arrow-up-right"></i></div>
+          </div>
+          <div class="orbit-note"><span class="orbit-dot"></span> Learn. Build. Improve. Repeat.</div>
+          <span class="hero-index">JAIPUR, INDIA · JECRC UNIVERSITY</span>
         </div>
-        <a href="#about" class="scroll-indicator" aria-label="Scroll to next section">
-            <i data-lucide="chevrons-down"></i>
-        </a>
+      </div>
+      <div class="hero-bottom shell"><span>SCROLL TO EXPLORE</span><a href="#about" aria-label="Scroll to about section"><i data-lucide="arrow-down"></i></a><span>01 — 06</span></div>
     </section>
 
-    <!-- About Section -->
-    <section class="section about" id="about">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">About Me</span>
-                <h2 class="section-title">Who I Am</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="about-grid">
-                <div class="about-text reveal-left">
-                    <p>I'm <strong>Shubh Dosi</strong>, a <strong>B.Tech CSE (AI & ML)</strong> student at <strong>JECRC University</strong>, driven by a deep curiosity for technology and innovation.</p>
-                    <p>My mission is to become a <strong>recognized tech leader</strong> — building impactful products, freelancing, and eventually launching my own startup. I believe in the power of consistent learning and execution.</p>
-                    <p>As a <strong>SIH Participant & Team Lead</strong>, I've experienced the thrill of building innovative solutions under pressure. I'm constantly experimenting with AI/ML, full-stack development, and Python scripting to turn ideas into reality.</p>
-                    <p class="hero-quote">"Learn → Build → Upload → Share → Repeat"</p>
-                    <div class="about-actions">
-                        <a href="https://github.com/shubhdosi012" target="_blank" class="btn btn-primary" rel="noopener noreferrer">
-                            <i data-lucide="github"></i>
-                            GitHub Profile
-                        </a>
-                        <a href="https://leetcode.com/u/shubhdosi012/" target="_blank" class="btn btn-outline" rel="noopener noreferrer">
-                            <i data-lucide="code-2"></i>
-                            LeetCode
-                        </a>
-                    </div>
-                </div>
-                <div class="about-skills reveal-right">
-                    <h3>Skills & Technologies</h3>
-                    <div class="skills-grid">
-                        <div class="skill-tag" data-level="learning">Python</div>
-                        <div class="skill-tag" data-level="learning">C Programming</div>
-                        <div class="skill-tag" data-level="learning">HTML / CSS</div>
-                        <div class="skill-tag" data-level="learning">JavaScript</div>
-                        <div class="skill-tag" data-level="beginner">Machine Learning</div>
-                        <div class="skill-tag" data-level="beginner">Deep Learning</div>
-                        <div class="skill-tag" data-level="learning">OOP</div>
-                        <div class="skill-tag" data-level="learning">Data Structures</div>
-                        <div class="skill-tag" data-level="learning">SQL</div>
-                        <div class="skill-tag" data-level="learning">Git & GitHub</div>
-                        <div class="skill-tag" data-level="beginner">React</div>
-                        <div class="skill-tag" data-level="beginner">Node.js</div>
-                    </div>
-
-                    <h3 style="margin-top: 32px;">Achievements</h3>
-                    <div class="achievements-list">
-                        <div class="achievement-item">
-                            <i data-lucide="award"></i>
-                            <span>IBM Data Visualisation</span>
-                        </div>
-                        <div class="achievement-item">
-                            <i data-lucide="trophy"></i>
-                            <span>SIH Participant · Worker-Side Developer</span>
-                        </div>
-                        <div class="achievement-item">
-                            <i data-lucide="users"></i>
-                            <span>250+ LinkedIn Connections</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section class="section section-anchor about-section" id="about">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="eyebrow">01 / ABOUT</p>
+          <h2>A little about <span>me.</span></h2>
+          <p class="section-intro">Curiosity first. Craft always. A growing journey in technology.</p>
         </div>
+        <div class="about-layout">
+          <div class="about-story">
+            <p class="lead-copy">I'm Shubh Dosi, a B.Tech Computer Science and Engineering student specialising in <strong>Artificial Intelligence &amp; Machine Learning</strong> at JECRC University.</p>
+            <p>I enjoy exploring how software works and using that understanding to create useful digital experiences. My interests span AI and machine learning, software engineering, full-stack development, programming and practical problem-solving.</p>
+            <p>I'm at the beginning of my professional journey, learning by building projects, experimenting with tools and improving one iteration at a time.</p>
+            <div class="philosophy"><span>MY WORKING PHILOSOPHY</span><strong>Learn. Build. Improve. Repeat.</strong></div>
+          </div>
+          <aside class="education-card">
+            <div class="card-icon"><i data-lucide="graduation-cap"></i></div>
+            <p class="eyebrow">EDUCATION</p>
+            <h3>JECRC University</h3>
+            <p>B.Tech · Computer Science &amp; Engineering</p>
+            <span class="education-focus">Specialisation: Artificial Intelligence &amp; Machine Learning</span>
+            <div class="education-footer"><span>Jaipur, Rajasthan</span><span>Currently pursuing</span></div>
+          </aside>
+        </div>
+      </div>
     </section>
 
-    <!-- Projects Section -->
-    <section class="section projects" id="projects">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Portfolio</span>
-                <h2 class="section-title">My Projects</h2>
-                <div class="section-line"></div>
-            </div>
-
-            <div class="project-filters">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="ai">AI / ML</button>
-                <button class="filter-btn" data-filter="web">Web Dev</button>
-                <button class="filter-btn" data-filter="python">Python</button>
-            </div>
-
-            <div class="projects-grid">
- 
-                <div class="project-card reveal-up" data-category="web">
-                    <div class="project-image">
-                        <img src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%20340%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23f8fbff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ede9fe%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22600%22%20height%3D%22340%22%20fill%3D%22url(%23bg)%22%2F%3E%3Ccircle%20cx%3D%22530%22%20cy%3D%2240%22%20r%3D%2295%22%20fill%3D%22%237c3aed%22%20opacity%3D%22.08%22%2F%3E%3Crect%20x%3D%2228%22%20y%3D%2224%22%20width%3D%22544%22%20height%3D%22292%22%20rx%3D%2222%22%20fill%3D%22white%22%20stroke%3D%22%23e5eaf2%22%2F%3E%3Crect%20x%3D%2228%22%20y%3D%2224%22%20width%3D%22544%22%20height%3D%2248%22%20rx%3D%2222%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2254%22%20cy%3D%2248%22%20r%3D%227%22%20fill%3D%22%237c3aed%22%2F%3E%3Crect%20x%3D%2272%22%20y%3D%2242%22%20width%3D%22110%22%20height%3D%2210%22%20rx%3D%225%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Crect%20x%3D%2252%22%20y%3D%22100%22%20width%3D%2292%22%20height%3D%22190%22%20rx%3D%2212%22%20fill%3D%22%23f8fafc%22%2F%3E%3Crect%20x%3D%2268%22%20y%3D%22122%22%20width%3D%2260%22%20height%3D%228%22%20rx%3D%224%22%20fill%3D%22%237c3aed%22%20opacity%3D%22.75%22%2F%3E%3Crect%20x%3D%2268%22%20y%3D%22150%22%20width%3D%2248%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Crect%20x%3D%2268%22%20y%3D%22175%22%20width%3D%2255%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Ctext%20x%3D%22174%22%20y%3D%2299%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22700%22%20fill%3D%22%23172033%22%3EShubh%20Dosi%20Verse%3C%2Ftext%3E%3Crect%20x%3D%22185%22%20y%3D%22115%22%20width%3D%22145%22%20height%3D%22165%22%20rx%3D%2212%22%20fill%3D%22%23ede9fe%22%2F%3E%3Crect%20x%3D%22350%22%20y%3D%22115%22%20width%3D%22165%22%20height%3D%2272%22%20rx%3D%2212%22%20fill%3D%22%23ede9fe%22%2F%3E%3Crect%20x%3D%22350%22%20y%3D%22203%22%20width%3D%22165%22%20height%3D%2277%22%20rx%3D%2212%22%20fill%3D%22%23ede9fe%22%2F%3E%3Cpath%20d%3D%22M205%20245%20L235%20215%20L265%20225%20L305%20175%22%20fill%3D%22none%22%20stroke%3D%22%237c3aed%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%2F%3E%3Crect%20x%3D%22370%22%20y%3D%22137%22%20width%3D%22115%22%20height%3D%229%22%20rx%3D%224%22%20fill%3D%22%237c3aed%22%20opacity%3D%22.7%22%2F%3E%3Crect%20x%3D%22370%22%20y%3D%22160%22%20width%3D%2290%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22%23cbd5e1%22%2F%3E%3C%2Fsvg%3E" alt="Shubh Dosi Verse project preview illustration" class="project-img" loading="lazy">
-                        <div class="project-overlay">
-                            <a href="https://github.com/shubhdosi012/shubh-class-project" target="_blank" class="project-link" aria-label="View Shubh Dosi Verse source code" rel="noopener noreferrer"><i data-lucide="github"></i></a>
-                        </div>
-                        <span class="project-status completed">Public Repository</span>
-                    </div>
-                    <div class="project-info">
-                        <div class="project-tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span><span class="tag">Framer Motion</span></div>
-                        <h3>Shubh Dosi Verse</h3>
-                        <p>A portfolio-style website created with Lovable, exploring a modern responsive interface and AI-assisted frontend development.</p>
-                        <div class="project-actions">
-                            <a href="https://github.com/shubhdosi012/shubh-class-project" target="_blank" rel="noopener noreferrer" class="project-github-btn"><i data-lucide="github"></i><span>GitHub</span><i data-lucide="arrow-up-right"></i></a>
-                            
-                        </div>
-                    </div>
-                </div>
- 
-                <div class="project-card reveal-up" data-category="web">
-                    <div class="project-image">
-                        <img src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%20340%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23f8fbff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ccfbf1%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22600%22%20height%3D%22340%22%20fill%3D%22url(%23bg)%22%2F%3E%3Ccircle%20cx%3D%22530%22%20cy%3D%2240%22%20r%3D%2295%22%20fill%3D%22%230d9488%22%20opacity%3D%22.08%22%2F%3E%3Crect%20x%3D%2228%22%20y%3D%2224%22%20width%3D%22544%22%20height%3D%22292%22%20rx%3D%2222%22%20fill%3D%22white%22%20stroke%3D%22%23e5eaf2%22%2F%3E%3Crect%20x%3D%2228%22%20y%3D%2224%22%20width%3D%22544%22%20height%3D%2248%22%20rx%3D%2222%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2254%22%20cy%3D%2248%22%20r%3D%227%22%20fill%3D%22%230d9488%22%2F%3E%3Crect%20x%3D%2272%22%20y%3D%2242%22%20width%3D%22110%22%20height%3D%2210%22%20rx%3D%225%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Crect%20x%3D%2252%22%20y%3D%22100%22%20width%3D%2292%22%20height%3D%22190%22%20rx%3D%2212%22%20fill%3D%22%23f8fafc%22%2F%3E%3Crect%20x%3D%2268%22%20y%3D%22122%22%20width%3D%2260%22%20height%3D%228%22%20rx%3D%224%22%20fill%3D%22%230d9488%22%20opacity%3D%22.75%22%2F%3E%3Crect%20x%3D%2268%22%20y%3D%22150%22%20width%3D%2248%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Crect%20x%3D%2268%22%20y%3D%22175%22%20width%3D%2255%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Ctext%20x%3D%22174%22%20y%3D%2299%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22700%22%20fill%3D%22%23172033%22%3EE-Commerce%20Inventory%20Management%3C%2Ftext%3E%3Crect%20x%3D%22185%22%20y%3D%22115%22%20width%3D%22145%22%20height%3D%22165%22%20rx%3D%2212%22%20fill%3D%22%23ccfbf1%22%2F%3E%3Crect%20x%3D%22350%22%20y%3D%22115%22%20width%3D%22165%22%20height%3D%2272%22%20rx%3D%2212%22%20fill%3D%22%23ccfbf1%22%2F%3E%3Crect%20x%3D%22350%22%20y%3D%22203%22%20width%3D%22165%22%20height%3D%2277%22%20rx%3D%2212%22%20fill%3D%22%23ccfbf1%22%2F%3E%3Cpath%20d%3D%22M205%20245%20L235%20215%20L265%20225%20L305%20175%22%20fill%3D%22none%22%20stroke%3D%22%230d9488%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%2F%3E%3Crect%20x%3D%22370%22%20y%3D%22137%22%20width%3D%22115%22%20height%3D%229%22%20rx%3D%224%22%20fill%3D%22%230d9488%22%20opacity%3D%22.7%22%2F%3E%3Crect%20x%3D%22370%22%20y%3D%22160%22%20width%3D%2290%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22%23cbd5e1%22%2F%3E%3C%2Fsvg%3E" alt="E-Commerce Inventory Management project preview illustration" class="project-img" loading="lazy">
-                        <div class="project-overlay">
-                            <a href="https://github.com/shubhdosi012/ecommerce-class-project" target="_blank" class="project-link" aria-label="View E-Commerce Inventory Management source code" rel="noopener noreferrer"><i data-lucide="github"></i></a>
-                        </div>
-                        <span class="project-status completed">Live Demo</span>
-                    </div>
-                    <div class="project-info">
-                        <div class="project-tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">E-Commerce</span><span class="tag">Inventory</span></div>
-                        <h3>E-Commerce Inventory Management</h3>
-                        <p>A student e-commerce demo combining a product storefront with an inventory dashboard for managing product records.</p>
-                        <div class="project-actions">
-                            <a href="https://github.com/shubhdosi012/ecommerce-class-project" target="_blank" rel="noopener noreferrer" class="project-github-btn"><i data-lucide="github"></i><span>GitHub</span><i data-lucide="arrow-up-right"></i></a>
-                            <a href="https://ecommerce-inventory-management-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-github-btn"><i data-lucide="external-link"></i><span>Live Demo</span><i data-lucide="arrow-up-right"></i></a>
-                        </div>
-                    </div>
-                </div>
- 
-                <div class="project-card reveal-up" data-category="ai">
-                    <div class="project-image">
-                        <img src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%20340%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23f8fbff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23dbeafe%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22600%22%20height%3D%22340%22%20fill%3D%22url(%23bg)%22%2F%3E%3Ccircle%20cx%3D%22530%22%20cy%3D%2240%22%20r%3D%2295%22%20fill%3D%22%232563eb%22%20opacity%3D%22.08%22%2F%3E%3Crect%20x%3D%2228%22%20y%3D%2224%22%20width%3D%22544%22%20height%3D%22292%22%20rx%3D%2222%22%20fill%3D%22white%22%20stroke%3D%22%23e5eaf2%22%2F%3E%3Crect%20x%3D%2228%22%20y%3D%2224%22%20width%3D%22544%22%20height%3D%2248%22%20rx%3D%2222%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2254%22%20cy%3D%2248%22%20r%3D%227%22%20fill%3D%22%232563eb%22%2F%3E%3Crect%20x%3D%2272%22%20y%3D%2242%22%20width%3D%22110%22%20height%3D%2210%22%20rx%3D%225%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Crect%20x%3D%2252%22%20y%3D%22100%22%20width%3D%2292%22%20height%3D%22190%22%20rx%3D%2212%22%20fill%3D%22%23f8fafc%22%2F%3E%3Crect%20x%3D%2268%22%20y%3D%22122%22%20width%3D%2260%22%20height%3D%228%22%20rx%3D%224%22%20fill%3D%22%232563eb%22%20opacity%3D%22.75%22%2F%3E%3Crect%20x%3D%2268%22%20y%3D%22150%22%20width%3D%2248%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Crect%20x%3D%2268%22%20y%3D%22175%22%20width%3D%2255%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Ctext%20x%3D%22174%22%20y%3D%2299%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22700%22%20fill%3D%22%23172033%22%3EBharatYatra%20AI%3C%2Ftext%3E%3Cpath%20d%3D%22M185%20245%20L245%20180%20L305%20220%20L365%20145%20L425%20185%20L500%20115%22%20fill%3D%22none%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22245%22%20cy%3D%22180%22%20r%3D%229%22%20fill%3D%22%232563eb%22%2F%3E%3Ccircle%20cx%3D%22365%22%20cy%3D%22145%22%20r%3D%229%22%20fill%3D%22%232563eb%22%2F%3E%3Ccircle%20cx%3D%22500%22%20cy%3D%22115%22%20r%3D%229%22%20fill%3D%22%232563eb%22%2F%3E%3C%2Fsvg%3E" alt="BharatYatra AI project preview illustration" class="project-img" loading="lazy">
-                        <div class="project-overlay">
-                            <a href="https://github.com/shubhdosi012/DL-Project" target="_blank" class="project-link" aria-label="View BharatYatra AI source code" rel="noopener noreferrer"><i data-lucide="github"></i></a>
-                        </div>
-                        <span class="project-status completed">Public Repository</span>
-                    </div>
-                    <div class="project-info">
-                        <div class="project-tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Tailwind CSS</span><span class="tag">AI Planner</span></div>
-                        <h3>BharatYatra AI</h3>
-                        <p>A browser-first India travel planner with destination discovery, smart itinerary recommendations, budget planning and Hindi/English UI.</p>
-                        <div class="project-actions">
-                            <a href="https://github.com/shubhdosi012/DL-Project" target="_blank" rel="noopener noreferrer" class="project-github-btn"><i data-lucide="github"></i><span>GitHub</span><i data-lucide="arrow-up-right"></i></a>
-                            
-                        </div>
-                    </div>
-                </div>
- 
-                <div class="project-card reveal-up" data-category="ai">
-                    <div class="project-image">
-                        <img src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%20340%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bg%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23f8fbff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ede9fe%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22600%22%20height%3D%22340%22%20fill%3D%22url(%23bg)%22%2F%3E%3Ccircle%20cx%3D%22530%22%20cy%3D%2240%22%20r%3D%2295%22%20fill%3D%22%237c3aed%22%20opacity%3D%22.08%22%2F%3E%3Crect%20x%3D%2228%22%20y%3D%2224%22%20width%3D%22544%22%20height%3D%22292%22%20rx%3D%2222%22%20fill%3D%22white%22%20stroke%3D%22%23e5eaf2%22%2F%3E%3Crect%20x%3D%2228%22%20y%3D%2224%22%20width%3D%22544%22%20height%3D%2248%22%20rx%3D%2222%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2254%22%20cy%3D%2248%22%20r%3D%227%22%20fill%3D%22%237c3aed%22%2F%3E%3Crect%20x%3D%2272%22%20y%3D%2242%22%20width%3D%22110%22%20height%3D%2210%22%20rx%3D%225%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Crect%20x%3D%2252%22%20y%3D%22100%22%20width%3D%2292%22%20height%3D%22190%22%20rx%3D%2212%22%20fill%3D%22%23f8fafc%22%2F%3E%3Crect%20x%3D%2268%22%20y%3D%22122%22%20width%3D%2260%22%20height%3D%228%22%20rx%3D%224%22%20fill%3D%22%237c3aed%22%20opacity%3D%22.75%22%2F%3E%3Crect%20x%3D%2268%22%20y%3D%22150%22%20width%3D%2248%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Crect%20x%3D%2268%22%20y%3D%22175%22%20width%3D%2255%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Ctext%20x%3D%22174%22%20y%3D%2299%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2219%22%20font-weight%3D%22700%22%20fill%3D%22%23172033%22%3ECareerLens%20AI%3C%2Ftext%3E%3Crect%20x%3D%22185%22%20y%3D%22115%22%20width%3D%22130%22%20height%3D%22165%22%20rx%3D%2210%22%20fill%3D%22%23ede9fe%22%2F%3E%3Crect%20x%3D%22205%22%20y%3D%22140%22%20width%3D%2290%22%20height%3D%229%22%20rx%3D%224%22%20fill%3D%22%237c3aed%22%2F%3E%3Crect%20x%3D%22205%22%20y%3D%22165%22%20width%3D%2275%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Crect%20x%3D%22205%22%20y%3D%22184%22%20width%3D%2285%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Crect%20x%3D%22205%22%20y%3D%22218%22%20width%3D%2290%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22%23cbd5e1%22%2F%3E%3Crect%20x%3D%22340%22%20y%3D%22125%22%20width%3D%22175%22%20height%3D%2270%22%20rx%3D%2212%22%20fill%3D%22%23ede9fe%22%2F%3E%3Crect%20x%3D%22340%22%20y%3D%22210%22%20width%3D%22175%22%20height%3D%2270%22%20rx%3D%2212%22%20fill%3D%22%23ede9fe%22%2F%3E%3C%2Fsvg%3E" alt="CareerLens AI project preview illustration" class="project-img" loading="lazy">
-                        <div class="project-overlay">
-                            <a href="https://github.com/shubhdosi012/CareerLens-AI" target="_blank" class="project-link" aria-label="View CareerLens AI source code" rel="noopener noreferrer"><i data-lucide="github"></i></a>
-                        </div>
-                        <span class="project-status completed">Public Repository</span>
-                    </div>
-                    <div class="project-info">
-                        <div class="project-tags"><span class="tag">AI</span><span class="tag">Resume Analyzer</span><span class="tag">Career Tools</span><span class="tag">SaaS</span></div>
-                        <h3>CareerLens AI</h3>
-                        <p>An AI-powered career companion for resume analysis, job matching, skill-gap insights, interview preparation and career roadmaps.</p>
-                        <div class="project-actions">
-                            <a href="https://github.com/shubhdosi012/CareerLens-AI" target="_blank" rel="noopener noreferrer" class="project-github-btn"><i data-lucide="github"></i><span>GitHub</span><i data-lucide="arrow-up-right"></i></a>
-                            
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-
-            <div class="projects-cta">
-                <a href="https://github.com/shubhdosi012/C-Programming-Lab/blob/main/Python-Learning/Bank%20Account%20Class.py" target="_blank" class="btn btn-outline" rel="noopener noreferrer">
-                    See All on GitHub →
-                </a>
-            </div>
+    <section class="section section-anchor expertise-section" id="expertise">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="eyebrow">02 / EXPERTISE</p>
+          <h2>Tools for turning ideas<br><span>into reality.</span></h2>
+          <p class="section-intro">A practical toolkit shaped by coursework, experimentation and project work.</p>
         </div>
+        <div class="expertise-grid">
+          <article class="expertise-card"><div class="expertise-icon"><i data-lucide="code-2"></i></div><p class="eyebrow">01 — PROGRAMMING</p><h3>Programming</h3><p>Core programming concepts and problem-solving foundations.</p><div class="tech-list"><span>Python</span><span>C</span><span>JavaScript</span></div></article>
+          <article class="expertise-card"><div class="expertise-icon"><i data-lucide="panels-top-left"></i></div><p class="eyebrow">02 — FRONTEND</p><h3>Frontend</h3><p>Responsive interfaces and modern component-driven web apps.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span></div></article>
+          <article class="expertise-card"><div class="expertise-icon"><i data-lucide="database"></i></div><p class="eyebrow">03 — BACKEND &amp; DATA</p><h3>Backend &amp; Database</h3><p>Application logic, APIs and data persistence in project environments.</p><div class="tech-list"><span>Node.js</span><span>Express</span><span>SQL</span><span>MongoDB</span><span>Supabase</span></div></article>
+          <article class="expertise-card"><div class="expertise-icon"><i data-lucide="brain-circuit"></i></div><p class="eyebrow">04 — AI &amp; ML</p><h3>AI &amp; Machine Learning</h3><p>Exploring intelligent applications and the foundations behind them.</p><div class="tech-list"><span>Artificial Intelligence</span><span>Machine Learning</span><span>Deep Learning</span><span>AI application development</span></div></article>
+          <article class="expertise-card"><div class="expertise-icon"><i data-lucide="terminal"></i></div><p class="eyebrow">05 — DEVELOPER TOOLS</p><h3>Developer Tools</h3><p>Tools that support building, collaborating and shipping projects.</p><div class="tech-list"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Vercel</span><span>Lovable</span></div></article>
+        </div>
+        <div class="skills-note"><span class="status-dot"></span><p><strong>Currently learning:</strong> strengthening AI/ML fundamentals, full-stack architecture and practical software engineering. Skill labels describe areas of work and study, not proficiency scores.</p></div>
+      </div>
     </section>
 
-    <!-- Progress / Scoreboard Section -->
-    <section class="section progress-section" id="progress">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">🚀 Dashboard</span>
-                <h2 class="section-title">My Progress</h2>
-                <div class="section-line"></div>
-            </div>
-
-            <div class="progress-grid">
-                <!-- Python Progress -->
-                <div class="progress-card reveal-up">
-                    <div class="progress-card-header">
-                        <div class="progress-icon python-icon">
-                            <i data-lucide="terminal"></i>
-                        </div>
-                        <h3>Python</h3>
-                    </div>
-                    <div class="progress-bar-container">
-                        <div class="progress-bar" data-percent="38" style="--bar-color: var(--accent-primary);">
-                            <div class="progress-bar-fill"></div>
-                        </div>
-                        <span class="progress-label">38 / 100 Python files</span>
-                    </div>
-                    <div class="progress-topics">
-                        <span class="topic-done">Variables</span>
-                        <span class="topic-done">I/O</span>
-                        <span class="topic-done">If-Else</span>
-                        <span class="topic-done">Loops</span>
-                        <span class="topic-done">Functions</span>
-                        <span class="topic-done">Lists</span>
-                        <span class="topic-done">Dicts</span>
-                        <span class="topic-done">OOP</span>
-                        <span class="topic-pending">File I/O</span>
-                        <span class="topic-pending">NumPy</span>
-                    </div>
-                </div>
-
-                <!-- C Programming -->
-                <div class="progress-card reveal-up">
-                    <div class="progress-card-header">
-                        <div class="progress-icon c-icon">
-                            <i data-lucide="code"></i>
-                        </div>
-                        <h3>C Programming</h3>
-                    </div>
-                    <div class="progress-bar-container">
-                        <div class="progress-bar" data-percent="24" style="--bar-color: #818cf8;">
-                            <div class="progress-bar-fill"></div>
-                        </div>
-                        <span class="progress-label">12 / 50 C programs</span>
-                    </div>
-                    <div class="progress-topics">
-                        <span class="topic-done">Sum</span>
-                        <span class="topic-done">Average</span>
-                        <span class="topic-done">Area</span>
-                        <span class="topic-done">Interest</span>
-                        <span class="topic-done">Swap</span>
-                        <span class="topic-pending">More...</span>
-                    </div>
-                </div>
-
-                <!-- LeetCode -->
-                <div class="progress-card reveal-up">
-                    <div class="progress-card-header">
-                        <div class="progress-icon lc-icon">
-                            <i data-lucide="swords"></i>
-                        </div>
-                        <h3>LeetCode</h3>
-                    </div>
-                    <p class="progress-label">Solved count is not embedded in this dashboard.</p>
-                    <a href="https://leetcode.com/u/shubhdosi012/" target="_blank" class="progress-link" rel="noopener noreferrer">
-                        View Profile <i data-lucide="arrow-up-right"></i>
-                    </a>
-                </div>
-
-                <!-- GitHub -->
-                <div class="progress-card reveal-up">
-                    <div class="progress-card-header">
-                        <div class="progress-icon gh-icon">
-                            <i data-lucide="github"></i>
-                        </div>
-                        <h3>GitHub</h3>
-                    </div>
-                    <div class="progress-bar-container">
-                        <div class="progress-bar" data-percent="50" style="--bar-color: #34d399;">
-                            <div class="progress-bar-fill"></div>
-                        </div>
-                        <span class="progress-label">5 / 10 Repositories</span>
-                    </div>
-                    <div class="progress-mini-stats">
-                        <div class="mini-stat">
-                            <strong>4</strong>
-                            <span>Public Repos</span>
-                        </div>
-                        <div class="mini-stat">
-                            <strong>5</strong>
-                            <span>Total Repos</span>
-                        </div>
-                    </div>
-                </div>
-
-
-            </div>
+    <section class="section section-anchor projects-section" id="projects">
+      <div class="shell">
+        <div class="section-heading section-heading-row">
+          <div><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I've <span>built.</span></h2><p class="section-intro">A selection of public projects, prototypes and learning experiments.</p></div>
+          <a class="text-link" href="https://github.com/shubhdosi012" target="_blank" rel="noopener noreferrer">All public repositories <i data-lucide="arrow-up-right"></i></a>
         </div>
+        <div class="filter-row" role="group" aria-label="Filter projects">
+          <button class="filter-button active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+          <button class="filter-button" data-filter="web" aria-pressed="false">Web Development</button>
+          <button class="filter-button" data-filter="other" aria-pressed="false">Other</button>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card" data-category="ai web">
+            <div class="project-art art-career" role="img" aria-label="Illustrated CareerLens AI resume analysis dashboard preview">
+              <div class="art-window"><div class="art-toolbar"><b></b><b></b><b></b><span>CareerLens AI</span></div><div class="career-layout"><div class="art-sidebar"><i></i><i></i><i></i><i></i></div><div class="career-main"><div class="art-heading">Resume insights <small>CAREER WORKSPACE</small></div><div class="career-stats"><div><small>ATS SCORE</small><strong>86</strong><em>+12 pts</em></div><div><small>SKILL MATCH</small><strong>78%</strong><em>Strong fit</em></div></div><div class="career-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="art-lines"><i></i><i></i><i></i></div></div></div></div><span class="art-label">AI CAREER COMPANION</span>
+            </div>
+            <div class="project-content"><div class="project-meta"><span>01 / AI PRODUCT</span><span>PUBLIC REPOSITORY</span></div><h3>CareerLens AI</h3><p>An AI-powered career companion for resume diagnostics, job-description matching, skill-gap insights, interview preparation, career roadmaps and application tracking.</p><div class="project-tags"><span>React</span><span>TypeScript</span><span>Gemini API</span><span>Supabase</span></div><div class="project-actions"><a href="https://github.com/shubhdosi012/CareerLens-AI" target="_blank" rel="noopener noreferrer" class="project-link">GitHub <i data-lucide="arrow-up-right"></i></a><button class="details-button" data-title="CareerLens AI" data-description="A full-stack career companion focused on helping students and job seekers review resumes, compare job descriptions, identify skill gaps, practise interviews, build career roadmaps and track applications. The repository README describes a demo mode when optional AI and database credentials are not configured." data-stack="React · TypeScript · Vite · Tailwind CSS · Express · Gemini API · Supabase">Project details <i data-lucide="plus"></i></button></div></div>
+          </article>
+          <article class="project-card" data-category="web other">
+            <div class="project-art art-commerce" role="img" aria-label="Illustrated e-commerce storefront and inventory management preview">
+              <div class="commerce-window"><div class="commerce-nav"><strong>atelier<span>.</span></strong><i></i><i></i><i></i></div><div class="commerce-title">Curated essentials <small>STORE OVERVIEW</small></div><div class="commerce-products"><div><b></b><i></i><small>Everyday carry</small></div><div><b></b><i></i><small>Studio objects</small></div><div><b></b><i></i><small>New arrivals</small></div></div><div class="commerce-footer"><span>Inventory overview</span><strong>128 items <em>↗</em></strong></div></div><span class="art-label">STOREFRONT + INVENTORY</span>
+            </div>
+            <div class="project-content"><div class="project-meta"><span>02 / WEB APPLICATION</span><span>PUBLIC REPOSITORY</span></div><h3>E-Commerce Inventory Management</h3><p>A student-built e-commerce demo combining a product storefront with an inventory interface for browsing products and managing product records.</p><div class="project-tags"><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vite</span></div><div class="project-actions"><a href="https://github.com/shubhdosi012/ecommerce-class-project" target="_blank" rel="noopener noreferrer" class="project-link">GitHub <i data-lucide="arrow-up-right"></i></a><a href="https://ecommerce-inventory-management-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">Live demo <i data-lucide="arrow-up-right"></i></a><button class="details-button" data-title="E-Commerce Inventory Management" data-description="A college AI-class project made with Lovable. It includes a responsive storefront, product search and category filtering, product detail dialog, cart interactions and an inventory interface for adding, editing and removing product records. The README notes that changes are stored in the current browser only; it is a student demo, not a production commerce backend." data-stack="React · TypeScript · Vite · Tailwind CSS · Lucide React">Project details <i data-lucide="plus"></i></button></div></div>
+          </article>
+          <article class="project-card" data-category="web">
+            <div class="project-art art-yatra" role="img" aria-label="Illustrated BharatYatra AI travel itinerary planner preview">
+              <div class="yatra-window"><div class="yatra-top"><strong>BharatYatra <span>AI</span></strong><small>DISCOVER INDIA</small></div><div class="yatra-hero"><div><small>YOUR NEXT JOURNEY</small><strong>Find your<br>kind of India.</strong><span>Explore · Plan · Experience</span></div><div class="india-map"><i></i><b></b><em></em></div></div><div class="yatra-cards"><span>Explore destinations</span><span>Build an itinerary</span><span>Plan your budget</span></div></div><span class="art-label">SMART INDIA TRAVEL PLANNER</span>
+            </div>
+            <div class="project-content"><div class="project-meta"><span>03 / WEB APPLICATION</span><span>PUBLIC REPOSITORY</span></div><h3>BharatYatra AI</h3><p>An India-focused travel planner with destination discovery, smart itinerary recommendations, budget planning and an English/Hindi interface.</p><div class="project-tags"><span>React</span><span>Vite</span><span>Tailwind CSS</span><span>JavaScript</span></div><div class="project-actions"><a href="https://github.com/shubhdosi012/DL-Project" target="_blank" rel="noopener noreferrer" class="project-link">GitHub <i data-lucide="arrow-up-right"></i></a><button class="details-button" data-title="BharatYatra AI" data-description="A browser-first India tourism planner with 108 curated destinations across states and union territories, destination search and filters, recommendation scoring, day-wise itineraries, INR budget breakdowns, English/Hindi UI, locally saved trips and an offline-capable service worker." data-stack="React · Vite · Tailwind CSS · JavaScript · Local JSON dataset">Project details <i data-lucide="plus"></i></button></div></div>
+          </article>
+          <article class="project-card" data-category="web other">
+            <div class="project-art art-verse" role="img" aria-label="Illustrated Shubh Dosi Verse portfolio website preview">
+              <div class="verse-window"><div class="verse-nav"><strong>SHUBH<span>.</span></strong><small>WORK&nbsp;&nbsp; ABOUT&nbsp;&nbsp; CONTACT</small></div><div class="verse-hero"><small>DESIGNING WITH INTENTION</small><strong>Ideas into<br><span>experiences.</span></strong><p>Creative technology · Digital craft</p><div class="verse-orb"></div></div><div class="verse-bottom"><span>SELECTED WORK</span><span>SCROLL TO EXPLORE ↓</span></div></div><span class="art-label">AI-ASSISTED PORTFOLIO CONCEPT</span>
+            </div>
+            <div class="project-content"><div class="project-meta"><span>04 / CREATIVE WEB</span><span>PUBLIC REPOSITORY</span></div><h3>Shubh Dosi Verse</h3><p>A portfolio-style website created with Lovable to explore responsive design, component-based development and an AI-assisted creative workflow.</p><div class="project-tags"><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Framer Motion</span></div><div class="project-actions"><a href="https://github.com/shubhdosi012/shubh-class-project" target="_blank" rel="noopener noreferrer" class="project-link">GitHub <i data-lucide="arrow-up-right"></i></a><button class="details-button" data-title="Shubh Dosi Verse" data-description="A separate college AI-class project created with Lovable. Its repository documents a portfolio-style concept and a React, TypeScript, Tailwind CSS, Framer Motion and Vite stack. A verified public live-demo URL is not currently listed in its README." data-stack="React · TypeScript · Tailwind CSS · Framer Motion · Vite">Project details <i data-lucide="plus"></i></button></div></div>
+          </article>
+        </div>
+        <p class="project-footnote">Project preview panels are custom-built visual mockups, not captured product screenshots. Only verified live links are shown.</p>
+      </div>
     </section>
 
-    <!-- Contact / Footer Section -->
-    <section class="section contact" id="contact">
-        <div class="container">
-            <div class="contact-wrapper">
-                <div class="contact-left reveal-left">
-                    <span class="section-tag">Contact</span>
-                    <h2 class="contact-title">Hello World</h2>
-                    <p class="contact-description">Got a project in mind, want to collaborate, or looking for a freelancer? I'd love to hear from you. Let's create something amazing together.</p>
-                    <a href="mailto:shubhdosi012@gmail.com" class="btn btn-primary btn-large">
-                        <i data-lucide="mail"></i>
-                        Get in Touch
-                    </a>
-                </div>
-                <div class="contact-right reveal-right">
-                    <div class="contact-links">
-                        <a href="https://github.com/shubhdosi012" target="_blank" class="contact-link-item" rel="noopener noreferrer">
-                            <i data-lucide="github"></i>
-                            <span>GitHub</span>
-                            <i data-lucide="arrow-up-right"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/shubh-dosi-575323311/" target="_blank" class="contact-link-item" rel="noopener noreferrer">
-                            <i data-lucide="linkedin"></i>
-                            <span>LinkedIn</span>
-                            <i data-lucide="arrow-up-right"></i>
-                        </a>
-                        <a href="https://leetcode.com/u/shubhdosi012/" target="_blank" class="contact-link-item" rel="noopener noreferrer">
-                            <i data-lucide="code-2"></i>
-                            <span>LeetCode</span>
-                            <i data-lucide="arrow-up-right"></i>
-                        </a>
-                        <a href="mailto:shubhdosi012@gmail.com" class="contact-link-item">
-                            <i data-lucide="mail"></i>
-                            <span>shubhdosi012@gmail.com</span>
-                            <i data-lucide="arrow-up-right"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
+    <section class="section section-anchor journey-section" id="journey">
+      <div class="shell">
+        <div class="section-heading"><p class="eyebrow">04 / JOURNEY</p><h2>My journey <span>so far.</span></h2><p class="section-intro">Learning in public, building with purpose and staying curious.</p></div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-marker"></span><div class="timeline-date">EDUCATION · ONGOING</div><div class="timeline-content"><h3>B.Tech CSE — AI &amp; ML</h3><p>Started my undergraduate journey at JECRC University, building foundations in computer science, programming and artificial intelligence.</p></div></article>
+          <article class="timeline-item"><span class="timeline-marker"></span><div class="timeline-date">HACKATHON EXPERIENCE</div><div class="timeline-content"><h3>Smart India Hackathon participant</h3><p>Contributed as a worker-side developer in a team hackathon project, learning how to collaborate and build toward a real-world problem statement.</p></div></article>
+          <article class="timeline-item"><span class="timeline-marker"></span><div class="timeline-date">CERTIFICATION · 2026</div><div class="timeline-content"><h3>IBM Data Visualisation</h3><p>Completed IBM's Data Visualisation learning course and strengthened my understanding of presenting data clearly.</p></div></article>
+          <article class="timeline-item"><span class="timeline-marker"></span><div class="timeline-date">BUILDING · CONTINUOUS</div><div class="timeline-content"><h3>From coursework to projects</h3><p>Exploring frontend development, AI-powered applications, travel planning tools and practical software workflows through independent and academic projects.</p></div></article>
         </div>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p class="footer-brand">Shubh Dosi</p>
-                <p class="footer-copy">© 2026. All rights reserved. Made with ❤️ by Shubh Dosi</p>
-            </div>
+    <section class="section section-anchor activity-section" id="activity">
+      <div class="shell">
+        <div class="section-heading"><p class="eyebrow">05 / DEVELOPER ACTIVITY</p><h2>Keep building. <span>Keep learning.</span></h2><p class="section-intro">Explore my public coding profiles for the latest activity and repositories.</p></div>
+        <div class="activity-grid">
+          <a class="activity-card github-activity" href="https://github.com/shubhdosi012" target="_blank" rel="noopener noreferrer"><div class="activity-card-head"><span class="activity-icon"><i data-lucide="github"></i></span><span>GITHUB <i data-lucide="arrow-up-right"></i></span></div><h3>Code, commits<br>&amp; collaboration.</h3><p>Browse public repositories, recent commits and contribution history directly on GitHub.</p><div class="contribution-wrap"><img src="https://ghchart.rshah.org/0071e3/shubhdosi012" alt="GitHub contribution graph for shubhdosi012" loading="lazy"><small>Contribution chart · provided by ghchart</small></div><strong class="activity-link">View GitHub profile <i data-lucide="arrow-up-right"></i></strong></a>
+          <a class="activity-card leetcode-activity" href="https://leetcode.com/u/shubhdosi012/" target="_blank" rel="noopener noreferrer"><div class="activity-card-head"><span class="activity-icon"><i data-lucide="code-2"></i></span><span>LEETCODE <i data-lucide="arrow-up-right"></i></span></div><h3>Problem solving,<br>one challenge at a time.</h3><p>Visit my LeetCode profile for current solved counts, submissions and practice history.</p><div class="leetcode-visual"><div class="leetcode-ring"><span>LC</span></div><div><strong>Practice in progress</strong><small>Live metrics are shown on my profile.</small></div></div><strong class="activity-link">View LeetCode profile <i data-lucide="arrow-up-right"></i></strong></a>
         </div>
-    </footer>
+        <p class="activity-note">No manually invented contribution, commit or problem-solving totals are displayed here.</p>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="section section-anchor contact-section" id="contact">
+      <div class="shell">
+        <div class="contact-panel">
+          <div class="contact-copy"><p class="eyebrow">06 / CONTACT</p><h2>Have something<br>interesting <span>in mind?</span></h2><p>I'm always interested in connecting with people who enjoy technology, creativity and building meaningful products.</p><a class="button button-primary" href="mailto:shubhdosi012@gmail.com">Email me <i data-lucide="arrow-up-right"></i></a><div class="contact-socials"><a href="https://github.com/shubhdosi012" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/shubh-dosi-575323311/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:shubhdosi012@gmail.com">Email</a></div></div>
+          <form class="contact-form" id="contactForm">
+            <label for="contactName">Name</label><input id="contactName" name="name" type="text" autocomplete="name" placeholder="Your name" required maxlength="80">
+            <label for="contactEmail">Email</label><input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="120">
+            <label for="contactSubject">Subject</label><input id="contactSubject" name="subject" type="text" placeholder="What would you like to discuss?" required maxlength="120">
+            <label for="contactMessage">Message</label><textarea id="contactMessage" name="message" rows="4" placeholder="Tell me a little about it..." required maxlength="3000"></textarea>
+            <button class="button button-dark submit-button" type="submit">Prepare email <i data-lucide="send"></i></button>
+            <p class="form-note" id="formNote" role="status">This form opens your email app with the message ready to send. It does not store or submit your details to a website server.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="shell footer-inner"><a class="brand" href="#home">SHUBH DOSI<span class="brand-dot">.</span></a><p>Building intelligent experiences with AI &amp; Code.</p><span>© <span id="year"></span> Shubh Dosi</span><a class="back-top" href="#top">Back to top ↑</a></div></footer>
+
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle"><div class="dialog-inner"><button class="dialog-close" id="dialogClose" aria-label="Close project details"><i data-lucide="x"></i></button><p class="eyebrow">PROJECT NOTES</p><h2 id="dialogTitle"></h2><p id="dialogDescription"></p><div class="dialog-stack" id="dialogStack"></div></div></dialog>
+  <script src="script.js" defer></script>
 </body>
 </html>
