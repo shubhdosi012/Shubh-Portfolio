@@ -40,3 +40,19 @@
 .insight-body p{font-size:12px;line-height:1.85;color:var(--muted);margin:0 0 12px}
 .insight-body p:last-child{margin-bottom:0}
 @media(max-width:760px){.insights-grid{grid-template-columns:1fr}.insight-card summary{min-height:0}.insight-card summary strong{margin:15px 0}}
+
+
+/* Live GitHub activity feed — matches existing activity card styling */
+.github-mark svg{display:block;width:21px;height:21px}
+.commit-feed{display:grid;gap:0;min-height:78px}
+.commit-loading{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:11px;padding:10px 2px}
+.commit-pulse{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px var(--accent-soft);animation:commitPulse 1.4s ease-in-out infinite}
+.commit-item{position:relative;display:flex;flex-direction:column;gap:5px;padding:10px 23px 10px 2px;border-bottom:1px solid var(--border);min-width:0}
+.commit-item:last-child{border-bottom:0}
+.commit-item strong{font-size:11px;line-height:1.45;color:var(--text);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.commit-item small{font-size:9px;color:var(--muted)}
+.commit-arrow{position:absolute;right:2px;top:13px;color:var(--accent);font-size:13px}
+.commit-empty{font-size:11px;line-height:1.6;color:var(--muted);margin:8px 0}
+.commit-feed>a:not(.commit-item){font-size:10px;color:var(--accent);text-decoration:none;margin:3px 0 8px}
+@keyframes commitPulse{50%{opacity:.45;transform:scale(.85)}}
+@media(prefers-reduced-motion:reduce){.commit-pulse{animation:none}}
