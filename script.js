@@ -196,7 +196,7 @@ function initParticles() {
             this.speedX = (Math.random() - 0.5) * 0.5;
             this.speedY = (Math.random() - 0.5) * 0.5;
             this.opacity = Math.random() * 0.5 + 0.1;
-            this.hue = 80 + Math.random() * 20; // lime green
+            this.hue = Math.random() > 0.5 ? 188 + Math.random() * 22 : 238 + Math.random() * 32; // electric cyan / blue
         }
 
         update() {
@@ -243,7 +243,7 @@ function initParticles() {
                 if (dist < 150) {
                     const opacity = (1 - dist / 150) * 0.15;
                     ctx.beginPath();
-                    ctx.strokeStyle = `hsla(90, 70%, 45%, ${opacity})`;
+                    ctx.strokeStyle = `hsla(195, 90%, 65%, ${opacity})`;
                     ctx.lineWidth = 0.5;
                     ctx.moveTo(particles[i].x, particles[i].y);
                     ctx.lineTo(particles[j].x, particles[j].y);
