@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shubhdosi012.github.io/Shubh-Portfolio/sitemap.xml
