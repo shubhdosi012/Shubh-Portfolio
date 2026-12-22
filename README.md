@@ -1,60 +1,54 @@
-# Shubh Dosi — Personal Portfolio
+# Shubh Dosi | Personal Portfolio
 
-My main personal portfolio website, designed and built by me with HTML, CSS, and JavaScript. It introduces my background, learning journey, and projects.
+A personal portfolio website built with HTML, CSS and JavaScript. It presents my background, selected projects, current technical interests and contact links.
 
-![Screenshot of my personal portfolio website](portfolio-website.jpg)
+## Website
 
-## Overview
+- GitHub repository: https://github.com/shubhdosi012/Shubh-Portfolio
+- GitHub Pages address: https://shubhdosi012.github.io/Shubh-Portfolio/
 
-This is my original, self-built portfolio. It is separate from **Shubh Dosi Verse** and **E-Commerce Inventory Management**, which are college AI-class projects created with Lovable.
+A custom domain has not yet been connected. The website should not be considered launch-ready until the domain and DNS configuration are completed and verified.
 
-- **Repository:** https://github.com/shubhdosi012/Shubh-Portfolio
-- **Website:** https://shubhdosi012.github.io/Shubh-Portfolio/
+## Pages
 
-## Website sections
-
-- **Home:** introduction and links to my work
-- **About:** academic background and learning interests
-- **Projects:** project cards with links to the available source code
-- **Progress:** learning tracker with repository-based counts
-- **Contact:** GitHub, LinkedIn, and other contact links
+- Home and profile
+- About
+- Selected projects
+- Technical toolkit
+- Contact
+- Privacy policy
+- Terms and conditions
 
 ## Built with
 
-- HTML5
-- CSS3
-- JavaScript
-- Lucide icons
+- HTML
+- CSS
+- Vanilla JavaScript
 - Google Fonts
 
-## Run locally
+## Local preview
 
-No build step is required.
+Clone the repository and open `index.html` in a browser, or run a local static server.
 
 ```bash
 git clone https://github.com/shubhdosi012/Shubh-Portfolio.git
 cd Shubh-Portfolio
+python -m http.server 8000
 ```
 
-Open `index.html` in a browser or use VS Code Live Server.
+Then visit http://localhost:8000.
 
-## What I practised
+## Project accuracy
 
-- Structuring a multi-section website
-- Responsive CSS and layout
-- JavaScript event handling and DOM interactions
-- Filters, animations, and navigation
-- Version control and project documentation
+Project descriptions distinguish personal work, course projects and team contributions. The StudyOS and SIH worker dashboard source repositories are private; links are provided only where a public repository or live deployment is available.
 
-## Planned improvements
+## Launch checklist
 
-- Keep project links connected to their actual source repositories
-- Test accessibility, mobile layouts, and reduced-motion settings
-- Refresh repository-based progress figures as practice work changes
-- Refresh the README preview whenever the website source changes
-
-## Other projects
-
-- [E-Commerce Inventory Management](https://github.com/shubhdosi012/ecommerce-class-project) — college AI-class project built with Lovable
-- [Shubh Dosi Verse](https://github.com/shubhdosi012/shubh-class-project) — separate college AI-class project built with Lovable
-- [Programming Lab](https://github.com/shubhdosi012/Programming-Lab) — C and Python learning exercises
+- [x] Remove custom cursor and unnecessary scroll effects
+- [x] Remove unsupported counters and claims
+- [x] Add favicon
+- [x] Add privacy policy
+- [x] Add terms and conditions
+- [ ] Connect a custom domain and verify DNS
+- [ ] Verify the favicon, legal pages and all links on the custom domain
+- [ ] Remove any hosting-provider or builder attribution from the deployed page, if present
