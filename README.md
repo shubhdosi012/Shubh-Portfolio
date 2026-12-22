@@ -1,22 +1,28 @@
 # Shubh Dosi — Personal Portfolio
 
-My main personal portfolio website, designed and built by me with HTML, CSS, and JavaScript. It introduces my background, learning journey, and projects.
+My personal portfolio website, built with HTML, CSS, and JavaScript. It introduces my background, learning journey, and selected projects.
+
+<p align="left">
+  <a href="https://shubhdosi012.github.io/Shubh-Portfolio/"><img src="https://img.shields.io/badge/Live%20Website-GitHub%20Pages-222222?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages website" /></a>
+  <a href="https://shubh-portfolio-shubhdosi012.vercel.app/"><img src="https://img.shields.io/badge/Deployment-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel deployment" /></a>
+</p>
 
 ![Screenshot of my personal portfolio website](portfolio-website.jpg)
 
 ## Overview
 
-This is my original, self-built portfolio. It is separate from **Shubh Dosi Verse** and **E-Commerce Inventory Management**, which are college AI-class projects created with Lovable.
+This is my main personal portfolio, separate from my college projects **Shubh Dosi Verse** and **E-Commerce Inventory Management**.
 
-- **Repository:** https://github.com/shubhdosi012/Shubh-Portfolio
-- **Website:** https://shubhdosi012.github.io/Shubh-Portfolio/
+- **Source code:** [GitHub repository](https://github.com/shubhdosi012/Shubh-Portfolio)
+- **Website:** [GitHub Pages](https://shubhdosi012.github.io/Shubh-Portfolio/)
+- **Vercel deployment:** [Open deployment](https://shubh-portfolio-shubhdosi012.vercel.app/)
 
 ## Website sections
 
 - **Home:** introduction and links to my work
 - **About:** academic background and learning interests
-- **Projects:** project cards with links to the available source code
-- **Progress:** learning tracker with repository-based counts
+- **Projects:** selected projects and source links
+- **Progress:** learning tracker
 - **Contact:** GitHub, LinkedIn, and other contact links
 
 ## Built with
@@ -46,15 +52,10 @@ Open `index.html` in a browser or use VS Code Live Server.
 - Filters, animations, and navigation
 - Version control and project documentation
 
-## Planned improvements
-
-- Keep project links connected to their actual source repositories
-- Test accessibility, mobile layouts, and reduced-motion settings
-- Refresh repository-based progress figures as practice work changes
-- Refresh the README preview whenever the website source changes
-
 ## Other projects
 
-- [E-Commerce Inventory Management](https://github.com/shubhdosi012/ecommerce-class-project) — college AI-class project built with Lovable
-- [Shubh Dosi Verse](https://github.com/shubhdosi012/shubh-class-project) — separate college AI-class project built with Lovable
+- [CareerLens AI](https://github.com/shubhdosi012/CareerLens-AI) — AI-powered career companion
+- [BharatYatra AI](https://github.com/shubhdosi012/DL-Project) — India tourism planner
+- [E-Commerce Inventory Management](https://github.com/shubhdosi012/ecommerce-class-project) — storefront and inventory UI
+- [StudyOS](https://shubhdosi012.github.io/StudyOS/) — student productivity workspace
 - [Programming Lab](https://github.com/shubhdosi012/Programming-Lab) — C and Python learning exercises
