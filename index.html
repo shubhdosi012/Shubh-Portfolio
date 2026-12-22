@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f3ee">
+  <meta name="theme-color" content="#070b18">
   <meta name="description" content="Shubh Dosi is a B.Tech Computer Science student at JECRC University, focused on programming, web development and applied AI projects.">
   <meta name="author" content="Shubh Dosi">
   <meta property="og:type" content="website">
@@ -19,6 +19,9 @@
   <script src="script.js" defer></script>
 </head>
 <body>
+  <canvas class="particle-field" aria-hidden="true"></canvas>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header" id="top">
@@ -42,10 +45,10 @@
     <section class="hero section-wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow"><span class="eyebrow-line"></span> Computer Science · AI &amp; ML</p>
-        <h1 id="hero-title">I build software<br>with <span>clarity and purpose.</span></h1>
+        <h1 id="hero-title">I build digital<br><span>experiences that matter.</span></h1>
         <p class="hero-intro">I'm Shubh Dosi, a B.Tech CSE student at JECRC University. I work across programming, web development and practical AI projects, learning by building and improving real applications.</p>
         <div class="hero-actions">
-          <a class="button button-dark" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
+          <a class="button button-dark" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
           <a class="text-link" href="https://github.com/shubhdosi012" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
         </div>
         <div class="hero-meta">
@@ -104,6 +107,7 @@
             <div class="project-number">01</div>
             <div class="project-body">
               <p class="project-type">Personal project · Web application</p>
+              <div class="project-visual visual-study" aria-hidden="true"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i><b>StudyOS / workspace</b></div><div class="mock-layout"><div class="mock-sidebar"><i></i><i></i><i></i><i></i></div><div class="mock-content"><strong>Good morning, learner.</strong><small>Your focus, organised.</small><div class="mock-stat-row"><i></i><i></i><i></i></div><div class="mock-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div><span class="visual-caption">STUDENT PRODUCTIVITY</span></div>
               <h3>StudyOS</h3>
               <p>A student-focused productivity project. The application is deployed as a live web experience; its source repository is currently private.</p>
               <div class="project-tags"><span>TypeScript</span><span>Web application</span></div>
@@ -116,6 +120,7 @@
             <div class="project-number">02</div>
             <div class="project-body">
               <p class="project-type">AI application · Public repository</p>
+              <div class="project-visual visual-career" aria-hidden="true"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i><b>CareerLens / insights</b></div><div class="career-dash"><div><small>RESUME SCORE</small><strong>92<span>/100</span></strong><em>Strong profile</em></div><div class="career-bars"><i></i><i></i><i></i><i></i><i></i></div></div><div class="career-lines"><i></i><i></i><i></i></div></div><span class="visual-caption">AI CAREER COMPANION</span></div>
               <h3>CareerLens AI</h3>
               <p>A full-stack career platform for resume diagnostics, job-description matching, skill-gap analysis, resume building, interview practice, career roadmaps and application tracking. AI-powered features use Gemini when configured, with a clearly labelled demo mode otherwise.</p>
               <div class="project-tags"><span>React</span><span>TypeScript</span><span>Gemini AI</span><span>Supabase</span></div>
@@ -128,6 +133,7 @@
             <div class="project-number">03</div>
             <div class="project-body">
               <p class="project-type">Team project · SIH26089</p>
+              <div class="project-visual visual-worker" aria-hidden="true"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i><b>SevaSangam / worker</b></div><div class="worker-head">Your work dashboard</div><div class="worker-cards"><i><b>08</b><small>New jobs</small></i><i><b>₹4.8k</b><small>This week</small></i></div><div class="worker-job"><b></b><span></span><span></span></div><div class="worker-job"><b></b><span></span><span></span></div></div><span class="visual-caption">COOPERATIVE GIG PLATFORM</span></div>
               <h3>Worker-side dashboard</h3>
               <p>A collaborative gig-services platform project. My contribution focused on the worker-side experience, including registration, profiles, job discovery, dashboards and earnings.</p>
               <div class="project-tags"><span>JavaScript</span><span>Dashboard</span><span>Teamwork</span></div>
@@ -140,6 +146,7 @@
             <div class="project-number">04</div>
             <div class="project-body">
               <p class="project-type">Course project · Web application</p>
+              <div class="project-visual visual-shop" aria-hidden="true"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i><b>Store / inventory</b></div><div class="shop-grid"><i><b></b><small>Product 01</small><em>₹1,299</em></i><i><b></b><small>Product 02</small><em>₹899</em></i><i><b></b><small>Product 03</small><em>₹2,499</em></i></div><div class="shop-stock"><span>STOCK OVERVIEW</span><b></b><b></b><b></b></div></div><span class="visual-caption">COMMERCE & INVENTORY</span></div>
               <h3>E-commerce inventory management</h3>
               <p>A college project exploring a sample product storefront and an inventory dashboard.</p>
               <div class="project-tags"><span>TypeScript</span><span>Web application</span></div>
@@ -152,6 +159,7 @@
             <div class="project-number">05</div>
             <div class="project-body">
               <p class="project-type">Programming practice · Public repository</p>
+              <div class="project-visual visual-code" aria-hidden="true"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i><b>main.py</b></div><div class="code-lines"><span>01</span><i>def</i> build_solution():</div><div class="code-lines"><span>02</span> &nbsp; <b>ideas</b> = ["learn", "build"]</div><div class="code-lines"><span>03</span> &nbsp; <i>for</i> idea <i>in</i> ideas:</div><div class="code-lines"><span>04</span> &nbsp; &nbsp; print(idea)</div><div class="code-lines"><span>05</span> &nbsp; <em>return</em> progress</div></div><span class="visual-caption">CODE / PRACTICE / REPEAT</span></div>
               <h3>Programming Lab</h3>
               <p>A collection of C fundamentals, Python exercises and small practice projects used to strengthen programming foundations.</p>
               <div class="project-tags"><span>C</span><span>Python</span><span>Problem solving</span></div>
@@ -164,6 +172,7 @@
             <div class="project-number">06</div>
             <div class="project-body">
               <p class="project-type">Independent project · Travel planner</p>
+              <div class="project-visual visual-travel" aria-hidden="true"><div class="travel-sun"></div><div class="travel-landmark"><i></i><b></b><i></i></div><div class="travel-info"><small>DISCOVER INDIA</small><strong>Your next journey<br>starts here.</strong><span>Explore · Plan · Experience</span></div><span class="visual-caption">SMART INDIA TRAVEL PLANNER</span></div>
               <h3>BharatYatra AI</h3>
               <p>A browser-based India travel planner covering 28 states and 8 Union Territories, with destination search and filters, interest-based recommendations, day-wise itineraries, INR budget breakdowns, and English/Hindi support. Planning data works locally without requiring an account or API key.</p>
               <div class="project-tags"><span>React</span><span>Vite</span><span>Tailwind CSS</span><span>JavaScript</span></div>
