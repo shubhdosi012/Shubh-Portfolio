@@ -2,7 +2,8 @@ document.addEventListener("DOMContentLoaded",function(){
   if(window.lucide){window.lucide.createIcons();}
   const root=document.documentElement;
   const themeButton=document.getElementById("themeToggle");
-  const savedTheme=localStorage.getItem("shubh-theme");
+  let savedTheme=null;
+  try{savedTheme=localStorage.getItem("shubh-theme");}catch(error){/* Storage can be unavailable in private or restricted contexts. */}
   const preferred=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
   function setTheme(theme){
     root.dataset.theme=theme;
@@ -10,7 +11,7 @@ document.addEventListener("DOMContentLoaded",function(){
     themeButton.setAttribute("aria-label",theme==="dark"?"Switch to light theme":"Switch to dark theme");
     themeButton.innerHTML='<i data-lucide="'+(theme==="dark"?"sun":"moon")+'"></i>';
     if(window.lucide){window.lucide.createIcons();}
-    localStorage.setItem("shubh-theme",theme);
+    try{localStorage.setItem("shubh-theme",theme);}catch(error){/* Theme still works for this page view. */}
   }
   setTheme(savedTheme||preferred);
   themeButton.addEventListener("click",function(){setTheme(root.dataset.theme==="dark"?"light":"dark");});
@@ -24,20 +25,32 @@ document.addEventListener("DOMContentLoaded",function(){
     menuToggle.innerHTML='<i data-lucide="'+(open?"x":"menu")+'"></i>';
     if(window.lucide){window.lucide.createIcons();}
   });
-  document.querySelectorAll(".nav-link").forEach(function(link){
-    link.addEventListener("click",function(){navLinks.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");menuToggle.innerHTML='<i data-lucide="menu"></i>';if(window.lucide){window.lucide.createIcons();}});
+  function closeMobileMenu(){
+    navLinks.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded","false");
+    menuToggle.setAttribute("aria-label","Open navigation");
+    menuToggle.innerHTML='<i data-lucide="menu"></i>';
+    if(window.lucide){window.lucide.createIcons();}
+  }
+  document.querySelectorAll(".nav-link").forEach(function(link){link.addEventListener("click",closeMobileMenu);});
+  document.addEventListener("keydown",function(event){if(event.key==="Escape"&&navLinks.classList.contains("open"))closeMobileMenu();});
+  document.addEventListener("click",function(event){
+    if(navLinks.classList.contains("open")&&!navLinks.contains(event.target)&&!menuToggle.contains(event.target))closeMobileMenu();
   });
+  window.addEventListener("resize",function(){if(window.innerWidth>760)closeMobileMenu();});
 
   const sections=[...document.querySelectorAll("main section[id]")];
   const links=[...document.querySelectorAll(".nav-link")];
-  const observer=new IntersectionObserver(function(entries){
-    entries.forEach(function(entry){
-      if(entry.isIntersecting){
-        links.forEach(function(link){link.classList.toggle("active",link.getAttribute("href")==="#"+entry.target.id);});
-      }
-    });
-  },{rootMargin:"-35% 0px -55% 0px"});
-  sections.forEach(function(section){observer.observe(section);});
+  if("IntersectionObserver" in window){
+    const observer=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          links.forEach(function(link){link.classList.toggle("active",link.getAttribute("href")==="#"+entry.target.id);});
+        }
+      });
+    },{rootMargin:"-35% 0px -55% 0px"});
+    sections.forEach(function(section){observer.observe(section);});
+  }
 
   const roleText=document.getElementById("roleText");
   const roles=["AI engineering","software development","AI-powered products","machine learning"];
@@ -83,8 +96,13 @@ document.addEventListener("DOMContentLoaded",function(){
   });
   document.getElementById("year").textContent=new Date().getFullYear();
 
-  const revealObserver=new IntersectionObserver(function(entries){
-    entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add("is-visible");revealObserver.unobserve(entry.target);}});
-  },{threshold:.12});
-  document.querySelectorAll(".section-heading,.about-story,.education-card,.expertise-card,.project-card,.timeline-item,.activity-card,.contact-panel").forEach(function(el){el.classList.add("reveal");revealObserver.observe(el);});
+  const revealTargets=document.querySelectorAll(".section-heading,.about-story,.education-card,.expertise-card,.project-card,.timeline-item,.activity-card,.contact-panel,.insight-card");
+  if("IntersectionObserver" in window){
+    const revealObserver=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add("is-visible");revealObserver.unobserve(entry.target);}});
+    },{threshold:.12});
+    revealTargets.forEach(function(el){el.classList.add("reveal");revealObserver.observe(el);});
+  }else{
+    revealTargets.forEach(function(el){el.classList.add("is-visible");});
+  }
 });
