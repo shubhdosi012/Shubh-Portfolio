@@ -165,3 +165,121 @@ img { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+
+/* Refined royal finish: warm ivory, deep forest and restrained antique gold. */
+:root {
+  --paper: #f5f2e9;
+  --paper-deep: #ebe6d9;
+  --ink: #17231d;
+  --muted: #626a60;
+  --line: #d5cdbb;
+  --accent: #9a7840;
+  --accent-dark: #244333;
+  --white: #fffdf7;
+}
+body {
+  background:
+    radial-gradient(ellipse at 82% 8%, rgba(176, 145, 83, .10), transparent 30rem),
+    radial-gradient(ellipse at 8% 38%, rgba(49, 82, 62, .055), transparent 34rem),
+    var(--paper);
+}
+.site-header {
+  background: rgba(245, 242, 233, .88);
+  border-bottom-color: rgba(154, 120, 64, .24);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+.wordmark span, .header-link:hover, .primary-nav a:hover,
+.text-link:hover, .project-links a:hover { color: var(--accent); }
+.hero { isolation: isolate; }
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: min(46vw, 590px);
+  aspect-ratio: 1;
+  right: 2%;
+  top: 8%;
+  border: 1px solid rgba(154, 120, 64, .16);
+  border-radius: 50%;
+  box-shadow: 0 0 0 22px rgba(154, 120, 64, .025), 0 0 0 48px rgba(154, 120, 64, .018);
+  pointer-events: none;
+  animation: halo-drift 18s ease-in-out infinite alternate;
+}
+.hero h1 { text-wrap: balance; }
+.hero h1 span, .section-heading h2 span {
+  color: #8b6b36;
+  background: linear-gradient(100deg, #73552b 0%, #b18d50 52%, #73552b 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.portrait-frame {
+  background: linear-gradient(145deg, #fffdf7, #e6dfce);
+  border-color: rgba(154, 120, 64, .34);
+  box-shadow: 0 24px 65px rgba(37, 43, 33, .10), 0 3px 12px rgba(37, 43, 33, .05);
+  transition: transform .7s cubic-bezier(.2,.75,.2,1), box-shadow .7s ease;
+}
+.hero-portrait:hover .portrait-frame {
+  transform: translateY(-7px) rotate(.35deg);
+  box-shadow: 0 32px 75px rgba(37, 43, 33, .15), 0 4px 16px rgba(154, 120, 64, .10);
+}
+.intro-strip, .work-section {
+  background: linear-gradient(115deg, rgba(235,230,217,.96), rgba(244,239,226,.96) 52%, rgba(230,225,210,.96));
+}
+.work-section { border-color: rgba(154, 120, 64, .22); }
+.project-row {
+  transition: background .35s ease, padding-left .35s ease;
+}
+.project-row:hover {
+  background: rgba(255, 253, 247, .52);
+  padding-left: 12px;
+}
+.project-row:hover .project-number { color: #b18d50; }
+.button {
+  transition: transform .28s ease, background .28s ease, color .28s ease, box-shadow .28s ease;
+}
+.button-dark {
+  background: linear-gradient(115deg, #172a20, #294a37);
+  box-shadow: 0 8px 22px rgba(23, 42, 32, .13);
+}
+.button-dark:hover {
+  background: linear-gradient(115deg, #294a37, #3d5a43);
+  transform: translateY(-2px);
+  box-shadow: 0 13px 28px rgba(23, 42, 32, .20);
+}
+.button-light:hover { transform: translateY(-2px); }
+.toolkit-column li { transition: color .2s ease, transform .2s ease; }
+.toolkit-column li:hover { color: var(--accent-dark); transform: translateX(4px); }
+.contact-section {
+  background:
+    radial-gradient(ellipse at 82% 12%, rgba(177, 141, 80, .16), transparent 32rem),
+    linear-gradient(125deg, #14231b, #1d3326 58%, #17271e);
+}
+.contact-inner > .eyebrow { color: #c6ad7c; }
+.contact-inner h2 { text-wrap: balance; }
+.contact-links { border-color: rgba(221, 211, 185, .22); }
+.site-footer { background: #101b15; }
+@keyframes halo-drift {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(-12px, 14px, 0) scale(1.035); }
+}
+@keyframes content-arrive {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy > * {
+    animation: content-arrive .75s both;
+  }
+  .hero-copy > *:nth-child(2) { animation-delay: .08s; }
+  .hero-copy > *:nth-child(3) { animation-delay: .16s; }
+  .hero-copy > *:nth-child(4) { animation-delay: .24s; }
+  .hero-copy > *:nth-child(5) { animation-delay: .32s; }
+  .hero-portrait { animation: content-arrive .9s .18s both; }
+}
+@media (max-width: 620px) {
+  .hero::before { width: 82vw; right: -14%; top: 34%; }
+  .project-row:hover { padding-left: 0; }
+}
