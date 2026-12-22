@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shubh-portfolio-git-premium-apple-portfolio-shubhdosi012.vercel.app/sitemap.xml
