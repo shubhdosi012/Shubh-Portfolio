@@ -57,5 +57,4 @@ Open `index.html` in a browser or use VS Code Live Server.
 - [CareerLens AI](https://github.com/shubhdosi012/CareerLens-AI) — AI-powered career companion
 - [BharatYatra AI](https://github.com/shubhdosi012/DL-Project) — India tourism planner
 - [E-Commerce Inventory Management](https://github.com/shubhdosi012/ecommerce-class-project) — storefront and inventory UI
-- [StudyOS](https://shubhdosi012.github.io/StudyOS/) — student productivity workspace
 - [Programming Lab](https://github.com/shubhdosi012/Programming-Lab) — C and Python learning exercises
