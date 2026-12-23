@@ -11,7 +11,7 @@ My personal portfolio website, built with HTML, CSS, and JavaScript. It introduc
 
 ## Overview
 
-This is my main personal portfolio, separate from my college projects **Shubh Dosi Verse** and **E-Commerce Inventory Management**.
+This is my main personal portfolio, separate from my academic class projects.
 
 - **Source code:** [GitHub repository](https://github.com/shubhdosi012/Shubh-Portfolio)
 - **Website:** [GitHub Pages](https://shubhdosi012.github.io/Shubh-Portfolio/)
@@ -52,9 +52,15 @@ Open `index.html` in a browser or use VS Code Live Server.
 - Filters, animations, and navigation
 - Version control and project documentation
 
-## Other projects
+## Academic class projects
 
-- [CareerLens AI](https://github.com/shubhdosi012/CareerLens-AI) — AI-powered career companion
-- [BharatYatra AI](https://github.com/shubhdosi012/DL-Project) — India tourism planner
-- [E-Commerce Inventory Management](https://github.com/shubhdosi012/ecommerce-class-project) — storefront and inventory UI
+The following repositories contain projects developed as part of my college coursework:
+
+- [CareerLens AI](https://github.com/shubhdosi012/CareerLens-AI) — class project exploring an AI-powered career companion
+- [BharatYatra AI](https://github.com/shubhdosi012/DL-Project) — class project exploring an India tourism planner
+- [E-Commerce Inventory Management](https://github.com/shubhdosi012/ecommerce-class-project) — class project exploring a storefront and inventory UI
+- [Shubh Dosi Verse](https://github.com/shubhdosi012/shubh-class-project) — class project exploring a portfolio-style interface
+
+## Other learning work
+
 - [Programming Lab](https://github.com/shubhdosi012/Programming-Lab) — C and Python learning exercises
